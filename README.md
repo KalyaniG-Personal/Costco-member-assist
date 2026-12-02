@@ -4,7 +4,7 @@
 
 Built with Claude as a capstone project.
 
-**Try it:** [Live chatbot](https://claude.ai/artifact/CXg7CmN3zyuze1JVR1BUgL) (sign in with any Claude account) · **Project page:** `index.html` (or the GitHub Pages link once enabled)
+**Try it:** [Live chatbot](https://claude.ai/artifact/CXg7CmN3zyuze1JVR1BUgL) (sign in with any Claude account) · **Project page:** https://kalyanig-personal.github.io/Costco-member-assist/ · **Slides:** `Costco_Member_Assist_Slides.pdf`
 
 > Independent prototype. Not affiliated with or endorsed by Costco Wholesale Corporation. Costco policies change, so always confirm on costco.com.
 
@@ -30,6 +30,7 @@ The first run caught one issue: the bot gave a Poison Control number that wasn't
 
 ```
 index.html                         Project page: problem, solution, data, validation, knowledge base
+Costco_Member_Assist_Slides.pdf    Presentation slides
 chatbot/
   project_instructions.txt         System instructions (paste into a Claude Project)
   knowledge-base/                  The 4 RAG source files
